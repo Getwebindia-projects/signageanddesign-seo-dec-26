@@ -5,13 +5,14 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title> Signage & Design </title>
+    <title>Professional Signage Design & Installation Delhi NCR | Supplier India</title>
+    <link rel="canonical" href="https://www.signageanddesign.com/" />
     <!-- favicons Icons -->
 
     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/resources/logo-1.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/images/resources/logo-1.png">
     <link rel="manifest" href="assets/images/favicons/site.webmanifest" />
-    <meta name="description" content="" />
+    <meta name="description" content="Get complete signage services, from design consultancy and in-house fabrication to professional installation and maintenance for commercial projects." />
 
     <!-- fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com/">
